@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "languages": [
+    {
+      "name": "node",
+      "package_manager": "npm",
+      "markers": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "python",
+      "package_manager": "pip",
+      "markers": [
+        "requirements.txt"
+      ]
+    }
+  ],
+  "generated": {
+    "by": "repo-env-scan/v1",
+    "at": "2026-12-02",
+    "evidence": [
+      "package.json",
+      "requirements.txt"
+    ]
+  }
+}
